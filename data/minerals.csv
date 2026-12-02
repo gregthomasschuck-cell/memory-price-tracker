@@ -179,3 +179,11 @@ date,series,value,unit,note,source_url
 2026-11-27,prnd_oxide_CN,731500,CNY/t,"Mysteel 730000-733000 (mid, 16:35 快讯), -500 d/d",https://www.mysteel.com/hot/1232533.html
 2026-11-27,dy_oxide_CN,1565,CNY/kg,"Mysteel 1550-1580 (mid, 16:35 快讯), -35 d/d",https://www.mysteel.com/hot/1232533.html
 2026-11-27,tb_oxide_CN,6715,CNY/kg,"Mysteel 6700-6730 (mid, 16:35 快讯), -60 d/d",https://www.mysteel.com/hot/1232533.html
+2026-11-30,gallium_4N_CN,1960,CNY/kg,"Mysteel Ga>=99.99% 当前价格 1960, +30 d/d (vs 1930 on Nov 27)",https://m.mysteel.com/hot/1540242.html
+2026-11-30,germanium_ingot_CN,31000,CNY/kg,"Mysteel 99.999% 当前价格 31000, flat vs Nov 27",https://m.mysteel.com/hot/1584623.html
+2026-11-30,antimony_ingot_CN,93000,CNY/t,"Mysteel 快讯 Nov 30 10:54: 1#锑锭 93000元/吨, 平; +3000 on Nov 26 (vs 86000 on Nov 23)",https://m.mysteel.com/hot/1540353.html
+2026-12-01,prnd_oxide_CN,735500,CNY/t,"Mysteel 734000-737000 (mid, 16:32 快讯), +4000 vs Nov 27",https://www.mysteel.com/hot/1232538.html
+2026-12-01,dy_oxide_CN,1565,CNY/kg,"Mysteel 1550-1580 (mid, 16:32 快讯), flat vs Nov 27",https://www.mysteel.com/hot/1232538.html
+2026-12-01,tb_oxide_CN,6655,CNY/kg,"Mysteel 6630-6680 (mid, 16:32 快讯), -60 vs Nov 27",https://www.mysteel.com/hot/1232538.html
+2026-12-02,apt_CN,570000,CNY/t,"Mysteel APT 57万元/吨 on Dec 2, flat d/d; up from 55万元/吨 on Nov 20",https://thj.mysteel.com/wu/
+2026-11-26,helium_CN_tube,90.2,CNY/m3,"imported tube HP weekly avg Nov 20-26 (Mysteel 稀有气体周评), -1.5% w/w from 91.6; Nov monthly avg 91.9 (-11.8% m/m)",https://m.mysteel.com/hot/18985.html
