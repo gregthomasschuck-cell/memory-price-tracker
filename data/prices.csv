@@ -611,3 +611,6 @@ captured,table,title,updated,item,high,low,avg,chg
 2026-12-12,dram_spot,DRAM Spot Price,2026-12-11T18:10+08:00,DDR4 8Gb (1Gx8) 3200,70.0,24.0,40.321,-0.7
 2026-12-12,dram_spot,DRAM Spot Price,2026-12-11T18:10+08:00,DDR4 8Gb (1Gx8) eTT,5.0,4.5,4.82,-1.27
 2026-12-12,dram_spot,DRAM Spot Price,2026-12-11T18:10+08:00,DDR3 4Gb 512Mx8 1600/1866,22.5,9.1,13.765,0.0
+2026-12-13,pcc_oem_ssd_contract,PC-Client OEM SSD Contract Price (4Q'26),2026-10-29T10:00+08:00,1TB-mSATA/M.2 TLC PCIe-Value Grade,385.0,270.0,335.13,
+2026-12-13,pcc_oem_ssd_contract,PC-Client OEM SSD Contract Price (4Q'26),2026-10-29T10:00+08:00,512GB-mSATA/M.2 TLC PCIe-Value Grade,225.0,170.0,206.88,
+2026-12-13,pcc_oem_ssd_contract,PC-Client OEM SSD Contract Price (4Q'26),2026-10-29T10:00+08:00,256GB-mSATA/M.2 TLC PCIe-Value Grade,185.0,130.0,156.5,
