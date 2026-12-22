@@ -691,3 +691,10 @@ captured,table,title,updated,item,high,low,avg,chg
 2026-12-21,panel,Large-size panel price,2026-12-21T00:00+08:00,"LCD TV 55""W UHD Open-Cell",126.0,116.0,123.0,0.0
 2026-12-21,panel,Large-size panel price,2026-12-21T00:00+08:00,"Monitor 27""W FHD/IPS LED",66.4,58.0,63.6,0.0
 2026-12-21,panel,Large-size panel price,2026-12-21T00:00+08:00,"Notebook 14.0""W HD Flat-LED",27.9,26.2,26.7,0.0
+2026-12-22,dram_spot,DRAM Spot Price,2026-12-22T18:10+08:00,DDR5 16Gb (2Gx8) 4800/5600,63.0,34.5,50.167,-1.31
+2026-12-22,dram_spot,DRAM Spot Price,2026-12-22T18:10+08:00,DDR5 16Gb (2Gx8) eTT,31.8,28.7,30.0,0.0
+2026-12-22,dram_spot,DRAM Spot Price,2026-12-22T18:10+08:00,DDR4 16Gb (2Gx8) 3200,94.0,37.0,66.0,-0.38
+2026-12-22,dram_spot,DRAM Spot Price,2026-12-22T18:10+08:00,DDR4 16Gb (2Gx8) eTT,10.5,9.4,10.313,-0.84
+2026-12-22,dram_spot,DRAM Spot Price,2026-12-22T18:10+08:00,DDR4 8Gb (1Gx8) 3200,61.0,23.4,38.56,-0.62
+2026-12-22,dram_spot,DRAM Spot Price,2026-12-22T18:10+08:00,DDR4 8Gb (1Gx8) eTT,4.5,4.0,4.34,-1.36
+2026-12-22,dram_spot,DRAM Spot Price,2026-12-22T18:10+08:00,DDR3 4Gb 512Mx8 1600/1866,23.5,9.15,13.849,0.0
