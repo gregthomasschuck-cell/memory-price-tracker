@@ -754,3 +754,27 @@ captured,table,title,updated,item,high,low,avg,chg
 2026-12-30,dram_spot,DRAM Spot Price,2026-12-30T18:10+08:00,DDR4 8Gb (1Gx8) 3200,58.0,23.4,37.6,-0.79
 2026-12-30,dram_spot,DRAM Spot Price,2026-12-30T18:10+08:00,DDR4 8Gb (1Gx8) eTT,4.3,3.9,4.13,-0.96
 2026-12-30,dram_spot,DRAM Spot Price,2026-12-30T18:10+08:00,DDR3 4Gb 512Mx8 1600/1866,23.3,9.05,13.837,-0.09
+2026-12-31,dram_spot,DRAM Spot Price,2026-12-31T18:10+08:00,DDR5 16Gb (2Gx8) 4800/5600,60.0,33.5,47.729,-1.38
+2026-12-31,dram_spot,DRAM Spot Price,2026-12-31T18:10+08:00,DDR5 16Gb (2Gx8) eTT,31.4,28.0,29.6,0.0
+2026-12-31,dram_spot,DRAM Spot Price,2026-12-31T18:10+08:00,DDR4 16Gb (2Gx8) 3200,90.0,35.0,60.625,-1.82
+2026-12-31,dram_spot,DRAM Spot Price,2026-12-31T18:10+08:00,DDR4 16Gb (2Gx8) eTT,10.2,9.3,9.838,-0.88
+2026-12-31,dram_spot,DRAM Spot Price,2026-12-31T18:10+08:00,DDR4 8Gb (1Gx8) 3200,58.0,23.4,37.4,-0.53
+2026-12-31,dram_spot,DRAM Spot Price,2026-12-31T18:10+08:00,DDR4 8Gb (1Gx8) eTT,4.3,3.9,4.1,-0.73
+2026-12-31,dram_spot,DRAM Spot Price,2026-12-31T18:10+08:00,DDR3 4Gb 512Mx8 1600/1866,23.3,9.05,13.837,0.0
+2026-12-31,dram_contract,DRAM Contract Price (2H Nov),2026-11-30T15:00+08:00,DDR5 8GB SO-DIMM,175.0,160.0,165.0,0.0
+2026-12-31,dram_contract,DRAM Contract Price (2H Nov),2026-11-30T15:00+08:00,DDR4 16GB SO-DIMM,335.0,275.0,310.0,0.0
+2026-12-31,dram_contract,DRAM Contract Price (2H Nov),2026-11-30T15:00+08:00,DDR4 8GB SO-DIMM,175.0,160.0,170.0,0.0
+2026-12-31,dram_contract,DRAM Contract Price (2H Nov),2026-11-30T15:00+08:00,DDR4 16Gb 2Gx8,63.0,52.0,55.0,1.85
+2026-12-31,dram_contract,DRAM Contract Price (2H Nov),2026-11-30T15:00+08:00,DDR4 8Gb 1Gx8,36.5,25.5,28.0,1.82
+2026-12-31,dram_contract,DRAM Contract Price (2H Nov),2026-11-30T15:00+08:00,DDR4 4Gb 256Mx16,17.0,14.0,16.0,0.0
+2026-12-31,dram_contract,DRAM Contract Price (2H Nov),2026-11-30T15:00+08:00,DDR3 4Gb 256Mx16,16.5,14.0,15.5,0.0
+2026-12-31,flash_contract,NAND Flash Contract Price in Memory Card/UFD (2H Nov),2026-11-30T17:00+08:00,NAND 128Gb 16Gx8 MLC,28.5,27.5,28.17,-7.97
+2026-12-31,flash_contract,NAND Flash Contract Price in Memory Card/UFD (2H Nov),2026-11-30T17:00+08:00,NAND 64Gb 8Gx8 MLC,22.5,21.5,21.95,-6.71
+2026-12-31,flash_contract,NAND Flash Contract Price in Memory Card/UFD (2H Nov),2026-11-30T17:00+08:00,NAND 32Gb 4Gx8 MLC,18.0,17.1,17.46,-4.11
+2026-12-31,smartphone,LCD smartphone panel price,2026-12-31T00:00+08:00,Smartphone 5W HD IPS/Cell,1.7,1.2,1.4,0.0
+2026-12-31,smartphone,LCD smartphone panel price,2026-12-31T00:00+08:00,Smartphone 5.5W FHD IPS/Module,8.5,5.7,6.2,0.0
+2026-12-31,street,Monitor/TV street price,2026-12-31T00:00+08:00,"LCD MNT 18.5""W LED",74.9,74.9,74.9,-2.8
+2026-12-31,street,Monitor/TV street price,2026-12-31T00:00+08:00,"LCD MNT 21.5""W LED",122.0,96.9,99.9,-1.5
+2026-12-31,street,Monitor/TV street price,2026-12-31T00:00+08:00,"LCD MNT 34""W_WV LED",325.7,211.1,294.9,2.6
+2026-12-31,street,Monitor/TV street price,2026-12-31T00:00+08:00,"LCD MNT Curved 34""W",514.3,355.9,450.3,11.6
+2026-12-31,street,Monitor/TV street price,2026-12-31T00:00+08:00,"LCD TV 32""_LED",253.9,156.3,178.4,-1.0
